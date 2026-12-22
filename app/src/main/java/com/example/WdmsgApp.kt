@@ -82,6 +82,7 @@ class WdmsgApp : Application(), ImageLoaderFactory, Application.ActivityLifecycl
                     .build()
             }
             .respectCacheHeaders(false)
+            .crossfade(false)
             .build()
     }
 

@@ -33,7 +33,7 @@ fun ImageViewerDialog(
         ImageRequest.Builder(context)
             .data(imageUrl)
             .repeatCount(-1)
-            .crossfade(true)
+            .crossfade(false)
             .build()
     }
 

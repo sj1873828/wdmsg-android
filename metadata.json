@@ -2,5 +2,5 @@
   "name": "wdmsg",
   "description": "Mensajería en tiempo real con WebDAV y MQTT, reproducción de videos a pantalla completa, notas de voz y notificaciones con respuesta directa.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

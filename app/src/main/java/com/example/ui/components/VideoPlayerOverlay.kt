@@ -906,7 +906,7 @@ private fun FullscreenMediaImage(
         ImageRequest.Builder(context)
             .data(url)
             .apply { if (isGif) repeatCount(-1) }
-            .crossfade(!isGif)
+            .crossfade(false)
             .build()
     }
     Box(
